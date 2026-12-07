@@ -6,13 +6,14 @@ I work across the whole product: React and Next.js on the web, React Native and 
 
 ### Some of what I've shipped
 
-- **Taskeen, the launch allocation engine**: owned it from API to dashboard. It matches buyers' Expressions of Interest to units through priority rounds and maximum matching (Kuhn's algorithm), uses a revision fence inside MongoDB transactions so no unit ever goes to two buyers, and keeps Salesforce in sync through a transactional outbox. About 600 tests.
+- **Taskeen, the launch allocation engine**: owned it from API to dashboard. A main selling point in winning contracts with large new regional developers in Egypt: it shortens launches, settles unit conflicts between sales teams and admins, and distributes units to buyers fairly. It matches buyers' Expressions of Interest to units through priority rounds and maximum matching (Kuhn's algorithm), uses a revision fence inside MongoDB transactions so no unit ever goes to two buyers, and keeps Salesforce in sync through a transactional outbox. About 600 tests.
 - **Unit holds for sales reps**: lock-free holds where one atomic update and a short lease give exactly one winner when two reps grab the same unit. About 200 tests.
-- **Dynamic form engine**: versioned, per-customer EOI and reservation forms with 18 field types, conditional fields and ID / passport OCR, plus a no-code builder with a 19-check publish validator.
+- **Dynamic form engine**: lets each developer's admins build their own EOI, reservation and other forms. Versioned, with 18 field types, conditional fields and ID / passport OCR, plus a no-code builder with a 19-check publish validator.
 - **SakneenPro mobile app**: built in about six weeks, largely single-handed. One Expo / React Native codebase for iOS, Android and web.
 - **SODIC e-commerce storefront**: an Arabic / English storefront on Next.js 16. I cut its load time (LCP) from 13.5 s to 0.2 s and it scores 99 on Lighthouse.
 - **Design-system migration**: led the sales app's move from Ant Design to shadcn/ui and Tailwind across about 1,000 files, after co-leading its Next.js 12 to 15 upgrade, without pausing feature work.
-- **Maps and PDFs**: all Mapbox GL maps in the sales app and dashboard, and a server-side payment-plan and offer PDF service with worker threads and a content-addressed cache.
+- **Payment plans, offers and maps**: dynamic payment plans and customized offer PDFs, one of Sakneen's selling points, served by a server-side PDF service with worker threads and a content-addressed cache; plus all Mapbox GL maps in the sales app and dashboard.
+- **Auth0 to Stytch**: moved new organizations to Stytch to cut authentication costs for multi-tenant customers, behind a setting with rollback.
 
 Most of that code is private company work. The public repositories here are earlier learning projects from 2021–2022.
 
@@ -20,7 +21,7 @@ Most of that code is private company work. The public repositories here are earl
 
 TypeScript · React · Next.js · React Native · Expo · Node.js · NestJS · MongoDB · Redis · Tailwind CSS · Mapbox GL · Google Cloud · BigQuery · Salesforce · Jest · Vitest · Cypress
 
-I also work daily with AI coding agents (Claude Code, Cursor) and write the rules and skills that keep their output consistent with a team's standards.
+I wrote the AI-agent guidance (AGENTS.md, CLAUDE.md, Cursor rules, a code-review skill) for four repositories and work with Claude Code and Cursor daily.
 
 ### Contact
 

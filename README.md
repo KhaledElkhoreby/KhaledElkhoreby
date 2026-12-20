@@ -2,7 +2,7 @@
 
 Senior full-stack engineer in Cairo, Egypt. For four years I built [Sakneen](https://www.sakneen.com) (Y Combinator W21), the multi-tenant sales platform Egypt's leading real-estate developers use to run property launches. I joined as a software engineer in 2022 and was promoted twice, reaching senior in 2025.
 
-I work across the whole product: React and Next.js on the web, React Native and Expo on mobile, Node.js, NestJS and MongoDB on the backend, and Google Cloud and BigQuery for data.
+I work across the whole product: React and Next.js on the web, React Native and Expo on mobile, Node.js, NestJS, MongoDB and PostgreSQL on the backend, and Google Cloud and BigQuery for data.
 
 ### Some of what I've shipped
 
@@ -14,12 +14,13 @@ I work across the whole product: React and Next.js on the web, React Native and 
 - **Design-system migration**: led the sales app's move from Ant Design to shadcn/ui and Tailwind across about 1,000 files, after co-leading its Next.js 12 to 15 upgrade, without pausing feature work.
 - **Payment plans, offers and maps**: dynamic payment plans and customized offer PDFs, one of Sakneen's selling points, served by a server-side PDF service with worker threads and a content-addressed cache; plus all Mapbox GL maps in the sales app and dashboard.
 - **Auth0 to Stytch**: moved new organizations to Stytch to cut authentication costs for multi-tenant customers, behind a setting with rollback.
+- **Learning website student dashboard** (freelance, 2024): designed the PostgreSQL database and built the API and the dashboard with NestJS, TypeORM, GraphQL and Apollo Client. Used in production to follow and update students' progress and grades.
 
-Most of that code is private company work. The public repositories here are earlier learning projects from 2021–2022.
+Most of that code is private company or client work. The public repositories here are earlier learning projects from 2021–2022.
 
 ### Stack
 
-TypeScript · React · Next.js · React Native · Expo · Node.js · NestJS · MongoDB · Redis · Tailwind CSS · Mapbox GL · Google Cloud · BigQuery · Salesforce · Jest · Vitest · Cypress
+TypeScript · React · Next.js · React Native · Expo · Node.js · NestJS · MongoDB · PostgreSQL · Redis · Tailwind CSS · Mapbox GL · Google Cloud · BigQuery · Salesforce · Jest · Vitest · Cypress
 
 I wrote the AI-agent guidance (AGENTS.md, CLAUDE.md, Cursor rules, a code-review skill) for four repositories and work with Claude Code and Cursor daily.
 
